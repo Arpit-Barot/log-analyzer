@@ -1,0 +1,11 @@
+{
+    "summary": {
+        "ERROR": 2,
+        "INFO": 1,
+        "WARNING": 1,
+        "CRITICAL": 1
+    },
+    "repeated_errors": {
+        "Database connection failed": 2
+    }
+}

@@ -1,0 +1,5 @@
+2025-01-10 10:15:32 INFO User login successful
+2025-01-10 10:16:01 WARNING Disk usage at 80%
+2025-01-10 10:16:45 ERROR Database connection failed
+2025-01-10 10:17:10 ERROR Database connection failed
+2025-01-10 10:18:22 CRITICAL System out of memory
